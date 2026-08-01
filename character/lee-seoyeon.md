@@ -64,8 +64,13 @@ no text, no watermark, no logos, no babyface, no overly youthful rounded proport
 no beauty filter, no digital smoothing, no airbrushing, no plastic skin, no glossy skin
 ```
 
+## 생성 자산 (job ID)
+
+- 기준 캐릭터 시트: `404f3771-dcf5-4035-8b42-3e6fa161f85b` (soul_2, 16:9 스플릿 스크린 시트 — 캐릭터 등장 컷 생성 시 레퍼런스 미디어로 사용)
+- 에피소드 1 (테서랙트 오마주 장면) 시작 프레임: `0fa0c739-6ce7-4dbb-ab6d-cb7c7df159c0` (nano_banana_pro)
+
 ## 생성 설정
 
-- 이미지 모델: `soul_2` (Higgsfield Soul 2.0), quality `2k`
-- 기준 캐릭터 시트 job ID: `404f3771-dcf5-4035-8b42-3e6fa161f85b` (16:9 스플릿 스크린 시트 — 캐릭터 등장 컷 생성 시 레퍼런스 미디어로 사용)
+- 캐릭터 단독 이미지 모델: `soul_2` (Higgsfield Soul 2.0), quality `2k`
+- 장면 합성 모델(레퍼런스 기반): `nano_banana_pro`
 - 화면비: 본편 16:9 / 쇼츠 9:16
